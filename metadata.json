@@ -1,0 +1,6 @@
+{
+  "name": "VRealm",
+  "description": "Mobile-first virtual study and work space featuring live avatars, voice chat, real-time chatrooms, offline database sync, and customizable rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

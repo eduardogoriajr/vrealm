@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root,
+  [data-theme='studio-day'] {
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --vr-sidebar: #1b254b;
+    --vr-hero-from: #1b254b;
+    --vr-hero-via: #2b427e;
+    --vr-hero-to: #3b66b0;
+    --vr-accent: #38bdf8;
+    --vr-accent-2: #4f63d2;
+    --vr-canvas-bg: #eaf1fc;
+  }
+
+  [data-theme='campus-sage'] {
+    --vr-sidebar: #1e3a34;
+    --vr-hero-from: #1b3630;
+    --vr-hero-via: #295248;
+    --vr-hero-to: #3b7163;
+    --vr-accent: #10b981;
+    --vr-accent-2: #0d9488;
+    --vr-canvas-bg: #eef3ed;
+  }
+
+  [data-theme='midnight-slate'] {
+    --vr-sidebar: #10172f;
+    --vr-hero-from: #141e42;
+    --vr-hero-via: #1f2e5e;
+    --vr-hero-to: #2d4280;
+    --vr-accent: #38bdf8;
+    --vr-accent-2: #6366f1;
+    --vr-canvas-bg: #0d1426;
+  }
+
+  [data-theme='amber-dusk'] {
+    --vr-sidebar: #221a16;
+    --vr-hero-from: #2c2019;
+    --vr-hero-via: #443125;
+    --vr-hero-to: #634632;
+    --vr-accent: #f59e0b;
+    --vr-accent-2: #d97706;
+    --vr-canvas-bg: #181310;
+  }
+
+  [data-theme='aurora-nord'] {
+    --vr-sidebar: #0e1e2e;
+    --vr-hero-from: #0f2538;
+    --vr-hero-via: #163752;
+    --vr-hero-to: #1f4f70;
+    --vr-accent: #2dd4bf;
+    --vr-accent-2: #0ea5e9;
+    --vr-canvas-bg: #091521;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.vr-sidebar {
+  background-color: var(--vr-sidebar);
+}
+
+.vr-hero-gradient {
+  background-image: linear-gradient(
+    to bottom right,
+    var(--vr-hero-from),
+    var(--vr-hero-via),
+    var(--vr-hero-to)
+  );
+}
+
+.vr-accent-gradient {
+  background-image: linear-gradient(to right, var(--vr-accent), var(--vr-accent-2));
+}
+
+.vr-canvas-bg {
+  background-color: var(--vr-canvas-bg);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0px, env(safe-area-inset-top));
+}
